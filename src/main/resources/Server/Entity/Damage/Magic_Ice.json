@@ -1,0 +1,4 @@
+{
+  "Parent": "Spell_Magic",
+  "Inherits": "Spell_Magic"
+}

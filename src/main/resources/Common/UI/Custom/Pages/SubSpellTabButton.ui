@@ -1,0 +1,17 @@
+$C = "../Common.ui";
+
+@TabButtonStyle = TextButtonStyle(
+  Default: (Background: #506992, LabelStyle: (FontSize: 14, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center)),
+  Hovered: (Background: #8890c0, LabelStyle: (FontSize: 14, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center)),
+  Pressed: (Background: #3f5472, LabelStyle: (FontSize: 14, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center))
+);
+
+Group {
+    Group { Anchor: (Width: 16); }
+    TextButton #ToggleButton {
+      Text: "Subspell";
+      Anchor: (Height: 36, Width: 60);
+      Style: @TabButtonStyle;
+    }
+    Group { Anchor: (Width: 16); }
+}

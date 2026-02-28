@@ -1,0 +1,24 @@
+{
+  "Group": "kantale",
+  "Name": "Kantale",
+  "Version": "1.0.0",
+  "Description": "Morrowind-inspired Magic system for Hytale",
+  "Authors": [
+    {
+      "Name": "Erwann Le Guilly",
+      "Email": "",
+      "Url": ""
+    }
+  ],
+  "Website": "",
+  "ServerVersion": "*",
+  "Dependencies": {
+    "Hytale:EntityModule": "*"
+  },
+  "OptionalDependencies": {},
+  "LoadBefore": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": true,
+  "Main": "com.kantrophe.kantale.Kantale",
+  "SubPlugins": []
+}

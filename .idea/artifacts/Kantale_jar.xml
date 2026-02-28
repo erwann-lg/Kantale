@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="Kantale.jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Kantale_jar</output-path>
+    <root id="archive" name="Kantale.jar">
+      <element id="module-output" name="KantrophePlugin.main" />
+      <element id="dir-copy" path="$PROJECT_DIR$/src/main/resources" />
+    </root>
+  </artifact>
+</component>

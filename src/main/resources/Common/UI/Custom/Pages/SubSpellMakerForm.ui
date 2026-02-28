@@ -1,0 +1,124 @@
+$C = "../Common.ui";
+
+@PrimaryButtonStyle = TextButtonStyle(
+  Default: (Background: #3a7bd5, LabelStyle: (FontSize: 14, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center)),
+  Hovered: (Background: #4a8be5, LabelStyle: (FontSize: 14, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center)),
+  Pressed: (Background: #2a6bc5, LabelStyle: (FontSize: 14, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center))
+);
+
+@CancelButtonStyle = TextButtonStyle(
+  Default: (Background: #8b3a3a, LabelStyle: (FontSize: 14, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center)),
+  Hovered: (Background: #9b4a4a, LabelStyle: (FontSize: 14, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center)),
+  Pressed: (Background: #7b2a2a, LabelStyle: (FontSize: 14, TextColor: #ffffff, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center))
+);
+
+Group {
+
+  Group #MainContent {
+      Anchor: (Width: 380, Height: 260);
+      Background: #141c26(0.98);
+      LayoutMode: Top;
+      Padding: (Full: 20);
+      Visible: false;
+
+      Group {
+        LayoutMode: Left;
+        Anchor: (Height: 44);
+
+        Label {
+          Text: "School";
+          Anchor: (Width: 90);
+          Style: (FontSize: 14, TextColor: #96a9be, VerticalAlignment: Center);
+        }
+
+        $C.@DropdownBox #SchoolOption {
+          //@TooltipText = "Spell School";
+          Anchor: (Width: 220, Height: 34);
+        }
+      }
+
+      Group {
+        LayoutMode: Left;
+        Anchor: (Height: 44);
+
+        Label {
+          Text: "Effect";
+          Anchor: (Width: 90);
+          Style: (FontSize: 14, TextColor: #96a9be, VerticalAlignment: Center);
+        }
+
+        $C.@DropdownBox #EffectOption {
+          //@TooltipText = "Spell Effect";
+          Anchor: (Width: 220, Height: 34);
+        }
+      }
+
+      Group {
+        LayoutMode: Left;
+        Anchor: (Height: 44);
+
+        Label {
+          Text: "Target";
+          Anchor: (Width: 90);
+          Style: (FontSize: 14, TextColor: #96a9be, VerticalAlignment: Center);
+        }
+
+        $C.@DropdownBox #TargetOption {
+          //@TooltipText = "Spell Target";
+          Anchor: (Width: 220, Height: 34);
+        }
+      }
+
+      Group {
+        LayoutMode: Left;
+        Anchor: (Height: 44);
+
+        Label {
+          Text: "Magnitude";
+          Anchor: (Width: 90);
+          Style: (FontSize: 14, TextColor: #96a9be, VerticalAlignment: Center);
+        }
+
+        FloatSlider #MagnitudeOption {
+          //@TooltipText = "Spell Magnitude";
+          Style: $C.@DefaultSliderStyle;
+          Value : 5;
+          Min : 0;
+          Max : 20;
+          Step : 0.1;
+          Anchor: (Width: 170, Height: 24);
+        }
+        Label #MagnitudeValue {
+          //@TooltipText = "Spell Magnitude";
+          Padding : (Left: 10);
+          Style: (FontSize: 14, TextColor: #96a9be, VerticalAlignment: Center);
+        }
+      }
+
+      Group {
+        LayoutMode: Left;
+        Anchor: (Height: 44);
+
+        Label {
+          Text: "Duration";
+          Anchor: (Width: 90);
+          Style: (FontSize: 14, TextColor: #96a9be, VerticalAlignment: Center);
+        }
+
+        FloatSlider #DurationOption {
+          //@TooltipText = "Spell Duration";
+          Style: $C.@DefaultSliderStyle;
+          Value : 5;
+          Min : 0;
+          Max : 20;
+          Step : 1.0;
+          Anchor: (Width: 170, Height: 24);
+        }
+        Label #DurationValue {
+          //@TooltipText = "Spell Duration";
+          Padding : (Left: 10);
+          Style: (FontSize: 14, TextColor: #96a9be, VerticalAlignment: Center);
+        }
+      }
+  }
+}

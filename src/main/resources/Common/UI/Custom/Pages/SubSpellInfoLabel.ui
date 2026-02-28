@@ -1,0 +1,10 @@
+$C = "../Common.ui";
+
+Group {
+    Label #SubSpellInfo {
+      Text: "Subspell";
+
+      Anchor: (Height: 44);
+      Style: (FontSize: 20, TextColor: #96a9be, VerticalAlignment: Center);
+    }
+}
